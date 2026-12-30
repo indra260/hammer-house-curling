@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hammer House — curling: 8 ends, hammer, sweeping, AI skip</title>
+<meta name="description" content="Hammer House is a top-down curling game: draw behind guards, freeze to shot stone, sweep to carry and straighten, and out-skip a three-rung AI ladder over eight ends.">
+<style>
+  html, body {
+    margin: 0; height: 100%; overflow: hidden; background: #0a1a26;
+    display: grid; place-items: center;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  #game { display: block; touch-action: none; cursor: crosshair; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800"
+  aria-label="Hammer House curling. Mouse aims, hold space to charge weight and release to throw, Q and E set the turn, hold the mouse while the stone runs to sweep. Eight ends against an AI skip, with hammer, guards, draws and take-outs."></canvas>
+<p id="status" role="status" aria-live="polite">Hammer House curling. Press M for a match, P for practice drills, H for hot-seat.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
